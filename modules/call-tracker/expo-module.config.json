@@ -1,0 +1,5 @@
+{
+  "platforms": ["android", "apple"],
+  "apple": { "modules": ["CallTrackerModule"] },
+  "android": { "modules": ["expo.modules.calltracker.CallTrackerModule"] }
+}

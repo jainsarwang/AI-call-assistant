@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Call Tracker",
+    "slug": "call-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "plugins": ["expo-dev-client"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.callagent.tracker"
+    },
+    "android": {
+      "package": "com.callagent.tracker",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    }
+  }
+}
