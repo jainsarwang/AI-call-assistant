@@ -39,5 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
-android/
-ios/
+
+# secrets
+.env
+server/calls.db
+__pycache__/
+.venv
